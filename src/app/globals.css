@@ -1,0 +1,94 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 10% 95%; /* #f2f0ef off-white */
+    --foreground: 30 2% 15%; /* #282726 dark gray */
+    --card: 30 10% 95%;
+    --card-foreground: 30 2% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 2% 15%;
+    --primary: 25 100% 50%; /* #ff6a00 orange */
+    --primary-foreground: 0 0% 98%;
+    --secondary: 30 5% 90%;
+    --secondary-foreground: 30 2% 15%;
+    --muted: 30 5% 90%;
+    --muted-foreground: 30 2% 45%;
+    --accent: 25 100% 50%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 5% 85%;
+    --input: 30 5% 85%;
+    --ring: 25 100% 50%;
+    --radius: 0.5rem;
+  }
+  .dark {
+    --background: 30 5% 3%; /* #0e0d0c near-black */
+    --foreground: 0 0% 100%;
+    --card: 30 5% 3%;
+    --card-foreground: 0 0% 100%;
+    --popover: 30 5% 3%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 25 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 30 5% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 30 5% 15%;
+    --muted-foreground: 30 5% 65%;
+    --accent: 25 100% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 30 5% 15%;
+    --input: 30 5% 15%;
+    --ring: 25 100% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased transition-colors duration-500;
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.canvas-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+.parallax-hero {
+  height: 800vh;
+}
+
+.sticky-content {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/30 rounded-full hover:bg-primary/50 transition-colors;
+}

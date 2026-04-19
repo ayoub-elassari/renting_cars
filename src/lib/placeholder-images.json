@@ -1,0 +1,38 @@
+{
+  "placeholderImages": [
+    {
+      "id": "car1",
+      "description": "Range Rover Sport",
+      "imageUrl": "https://mfinozsjdlambdnftfql.supabase.co/storage/v1/object/public/renting_card/frame_000_delay-0.041s.webp",
+      "imageHint": "luxury suv"
+    },
+    {
+      "id": "car2",
+      "description": "Mercedes C-Class",
+      "imageUrl": "https://mfinozsjdlambdnftfql.supabase.co/storage/v1/object/public/reting_cars_v2/frame_000_delay-0.041s.png",
+      "imageHint": "elegant sedan"
+    }
+  ],
+  "carVariants": [
+    {
+      "id": "car1",
+      "name": "Range Rover Sport",
+      "tagline": "Drive Luxury",
+      "description": "Experience unmatched comfort and power with our premium SUV. Designed for those who demand excellence on every terrain.",
+      "themeColor": "#ff6a00",
+      "frameCount": 192,
+      "basePath": "https://mfinozsjdlambdnftfql.supabase.co/storage/v1/object/public/renting_card/frame_",
+      "extension": "_delay-0.041s.webp"
+    },
+    {
+      "id": "car2",
+      "name": "Mercedes C-Class",
+      "tagline": "Elegant Performance",
+      "description": "Smooth driving with a perfect blend of style and innovation. A masterpiece of engineering for the modern connoisseur.",
+      "themeColor": "#00a8ff",
+      "frameCount": 192,
+      "basePath": "https://mfinozsjdlambdnftfql.supabase.co/storage/v1/object/public/reting_cars_v2/frame_",
+      "extension": "_delay-0.041s.png"
+    }
+  ]
+}
